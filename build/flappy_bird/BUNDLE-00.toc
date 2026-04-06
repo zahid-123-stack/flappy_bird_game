@@ -1,0 +1,3 @@
+([('Flappy Bird',
+   '/Users/zahidmansur/flappy_bird_game/dist/Flappy Bird',
+   'EXECUTABLE')],)
